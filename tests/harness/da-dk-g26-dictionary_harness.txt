@@ -314,7 +314,7 @@
         { "input": "-ny", "output": "⠤⠝⠽" },
         { "input": "-nyrer", "output": "⠤⠝⠽⠗⠱" },
         { "input": "-når", "output": "⠤⠝" },
-        { "input": "-o", "output": "⠤⠠⠕", "xfail": "Fails because ?" },
+        { "input": "-o", "output": "⠤⠠⠕" },
         { "input": "-og", "output": "⠤⠉" },
         { "input": "-også", "output": "⠤⠉⠡" },
         { "input": "-oh", "output": "⠤⠕⠓" },
