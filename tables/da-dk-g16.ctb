@@ -1,6 +1,6 @@
 # Liblouis: Danish table for 6 dots grade 1
 #
-#  Copyright (C) 2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+#  Copyright (C) 2014-2016, Bue Vester-Andersen <bue@vester-andersen.dk>
 #
 #  This file is part of liblouis.
 #
@@ -24,7 +24,7 @@
 # If used alone, it will create 6 dots grade 1 with capital letters.
 # to eliminate capital letters except all caps, use this file together with da-dk-nocaps.uti.
 #
-# Version: Bue Vester-Andersen, 140511
+# Version: Bue Vester-Andersen, 10713
 
 include da-dk-common6.uti
 
