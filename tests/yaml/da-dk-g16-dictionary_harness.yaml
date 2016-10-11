@@ -1,4 +1,4 @@
-tables: [unicode.dis, da-dk-g16.ctb]
+tables: [tables/unicode.dis, tables/da-dk-g16.ctb]
 tests:
   - ['%', ⠚⠴]
   - ['%-grænsen', ⠚⠴⠤⠛⠗⠜⠝⠎⠑⠝]
