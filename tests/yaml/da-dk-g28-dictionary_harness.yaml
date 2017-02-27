@@ -1,4 +1,4 @@
-tables: [tables/unicode.dis, tables/da-dk-g28.ctb]
+table: [tables/unicode.dis, tables/da-dk-g28.ctb]
 tests:
   - [$, ⣲]
   - ['%', ⣚]
