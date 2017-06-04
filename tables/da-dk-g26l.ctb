@@ -608,6 +608,3 @@ nofor pass3 @6-1256 @6-12567
 # save ~ and |  before inserting extra letsigns and endcapsword in pass 2.
 nofor pass3 @45-6 @467 # Create alternative representation of "~"
 nofor pass3 @45-456 @4568
-
-# Include hyphenation file as the last thing
-include hyph_brl_da_dk.dic
