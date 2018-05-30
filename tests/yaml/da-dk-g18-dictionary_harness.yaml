@@ -1,4 +1,5 @@
 table: [tables/unicode.dis, tables/da-dk-g18.ctb]
+flags: {testmode: bothDirections}
 tests:
   - [$, ⣲]
   - ['%', ⣚]
