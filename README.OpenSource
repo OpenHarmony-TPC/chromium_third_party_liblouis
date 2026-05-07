@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "liblouis",
+        "License": "LGPL-2.1-or-later;GPL-3.0-or-later",
+        "License File": "COPYING.LESSER;COPYING",
+        "Version Number": "3.22.0",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/liblouis-github.git@9700847afb92cb35969bdfcbbfbbb74b9c7b3376",
+        "Description": "第三方软件liblouis，盲文翻译库"
+    }
+]
